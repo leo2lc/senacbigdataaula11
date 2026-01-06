@@ -13,3 +13,8 @@ numero_decimal = round(n_decimal, 1) #Arredonda
 
 print(f'{n_decimal:.2f}') # Formata para duas casas
 print(numero_decimal)
+
+#____________________________________________________________
+# Gerar números aleatórios dentro de uma lista
+lst_numeros = [random.randint(1, 10) for num in range(5)]
+print(lst_numeros)
