@@ -1,6 +1,15 @@
-#Bibliotecas
+# Bibliotecas
 import random
 
+# random.randint -> Números Inteiros
 n = random.randint(1, 10)
 m = random.randint(1, 10)
 print(n, m)
+
+#____________________________________________________________
+# Gerar números decimais
+n_decimal = random.uniform(1, 10)
+numero_decimal = round(n_decimal, 1) #Arredonda
+
+print(f'{n_decimal:.2f}') # Formata para duas casas
+print(numero_decimal)
